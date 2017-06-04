@@ -13,5 +13,5 @@
 [Trying CoreOS](Trying-CoreOS)
 
 
-* notes
-    * More "notes" are available in this repo master branch (https://github.com/rendoaw/notes)
+**Notes**
+* More "notes" are available in this repo master branch (https://github.com/rendoaw/notes)
