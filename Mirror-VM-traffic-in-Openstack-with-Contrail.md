@@ -126,7 +126,7 @@ As expected, sniffer receives UDP encapsulated packets. I went to try again and 
 
 Here is the result from wireshark, it can't decode UDP 8099. 
 
-![wireshark output vanilla] (https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_vanilla.png)
+![wireshark output vanilla](https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_vanilla.png)
 
 
 I also found out that there is a Lua-based custom dissectore provided by Contrail installation, they are:
@@ -135,7 +135,7 @@ I also found out that there is a Lua-based custom dissectore provided by Contrai
 
 I loaded them into wireshark and try to decode again. It's a bit better now, it can decode some of the headers but it still can't decode the original mirrored packets.
 
-    ![wireshark output with agent_dissector] (https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_with_agent_dissector.png)
+![wireshark output with agent_dissector](https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_with_agent_dissector.png)
 
 
 So far, i have no idea where to get the proper dissector. Maybe later i will modify the agent_dissector to be able to decode the original packets, but for now, i'll take the simple approach but removing the contrail header from original packet manually using editcap. 
@@ -150,7 +150,7 @@ So, let's remove the first 114 byte from the pcap file
 
 Now, if we open contrail-mirror-no-header.pcap, we will see the original mirrored packets.
 
-![wireshark output no header] (https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_no_header.png)
+![wireshark output no header](https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_no_header.png)
 
 
 
