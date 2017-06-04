@@ -8,5 +8,10 @@
 [Trying BGP Monitoring Protocol with OpenBMP](Trying-BGP-Monitoring-Protocol-with-OpenBMP)
 
 
-### System Administration
+### System Admin
 [Simple Telegram Bot to Monitor Linux Server](Simple-Telegram-Bot-to-Monitor-Linux-Server)
+[Trying CoreOS](Trying-CoreOS)
+
+
+* notes
+    * More "notes" are available in this repo master branch (https://github.com/rendoaw/notes)
