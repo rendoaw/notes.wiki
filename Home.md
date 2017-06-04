@@ -12,6 +12,7 @@
 [Simple Telegram Bot to Monitor Linux Server](Simple-Telegram-Bot-to-Monitor-Linux-Server)
 [Trying CoreOS](Trying-CoreOS)
 
+---------
 
 **Notes**
 * More "notes" are available in this repo master branch (https://github.com/rendoaw/notes)
