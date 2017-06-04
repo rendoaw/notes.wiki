@@ -11,6 +11,7 @@
 ### System Admin
 [Simple Telegram Bot to Monitor Linux Server](Simple-Telegram-Bot-to-Monitor-Linux-Server)
 [Trying CoreOS](Trying-CoreOS)
+[How to resize VM image](How-to-resize-VM-image)
 
 ---------
 
