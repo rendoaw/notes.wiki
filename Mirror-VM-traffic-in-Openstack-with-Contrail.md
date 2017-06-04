@@ -101,7 +101,7 @@ To use we own VM as sniffer VM, we need to launch the VM as an Service Instance.
 
 In my example above, i assigned second interface as left interface, this means the mirrored packet will be sent to this interface. Before we continue to decode the mirrored packets, let go back and see what is the actual wireshark output from the official Analyzer VM. 
 
-    ![analyzer vm wireshark output] (https://raw.github.com/rendoaw/notes/master/images/wireshark_in_analyzer_vm.png)
+![analyzer vm wireshark output] (https://raw.github.com/rendoaw/notes/master/images/wireshark_in_analyzer_vm.png)
 
 From the output above, we can see that the mirrored packet received by Analyzer VM with some additional headers. 
 Yes, vrouter will send the mirrored packet to the sniffer encapsulated inside UDP port 8099 with some additional header describing about which the virtual-network that the mirroring was performed.
@@ -125,7 +125,7 @@ As expected, sniffer receives UDP encapsulated packets. I went to try again and 
 
 Here is the result from wireshark, it can't decode UDP 8099. 
 
-    ![wireshark output vanilla] (https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_vanilla.png)
+![wireshark output vanilla] (https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_vanilla.png)
 
 
 I also found out that there is a Lua-based custom dissectore provided by Contrail installation, they are:
@@ -143,13 +143,13 @@ So far, i have no idea where to get the proper dissector. Maybe later i will mod
 Looking back to the wireshark output above, and since i know the VM interface that i mirrored the packet from has MAC address start with 00:00:5e, i can guess that the original packet start from byte 0x72 (114 decimal). 
 So, let's remove the first 114 byte from the pcap file
 
-    ```
-    # editcap -C 114 -F pcap contrail-mirror.pcap contrail-mirror-no-header.pcap
-    ```
+```
+# editcap -C 114 -F pcap contrail-mirror.pcap contrail-mirror-no-header.pcap
+```
 
 Now, if we open contrail-mirror-no-header.pcap, we will see the original mirrored packets.
 
-    ![wireshark output no header] (https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_no_header.png)
+![wireshark output no header] (https://raw.github.com/rendoaw/notes/master/images/contrail_wireshark_no_header.png)
 
 
 
