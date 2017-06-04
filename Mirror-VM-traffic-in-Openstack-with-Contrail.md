@@ -101,7 +101,8 @@ To use we own VM as sniffer VM, we need to launch the VM as an Service Instance.
 
 In my example above, i assigned second interface as left interface, this means the mirrored packet will be sent to this interface. Before we continue to decode the mirrored packets, let go back and see what is the actual wireshark output from the official Analyzer VM. 
 
-![analyzer vm wireshark output] (https://raw.github.com/rendoaw/notes/master/images/wireshark_in_analyzer_vm.png)
+
+![analyzer vm wireshark output](https://raw.github.com/rendoaw/notes/master/images/wireshark_in_analyzer_vm.png)
 
 From the output above, we can see that the mirrored packet received by Analyzer VM with some additional headers. 
 Yes, vrouter will send the mirrored packet to the sniffer encapsulated inside UDP port 8099 with some additional header describing about which the virtual-network that the mirroring was performed.
