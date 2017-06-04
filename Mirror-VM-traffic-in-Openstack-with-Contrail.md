@@ -10,7 +10,7 @@ I don't know what is the credential to access the Analyzer VM (probably there is
 Here is what i have done and what i found:
 
 
-#### Launch a linux VM as a sniffer instance
+#### **Launch a linux VM as a sniffer instance**
 
 To use we own VM as sniffer VM, we need to launch the VM as an Service Instance. Basically we will do the same as the official procedure but we are going to use our own VM image, not the analyzer VM.
 
@@ -65,7 +65,7 @@ To use we own VM as sniffer VM, we need to launch the VM as an Service Instance.
 
 
 
-##### Setup the sniffer
+##### **Setup the sniffer**
 
 * create a network policy
     
@@ -97,7 +97,7 @@ To use we own VM as sniffer VM, we need to launch the VM as an Service Instance.
 
 
 
-#### Sniff the mirrored packet
+#### **Sniff the mirrored packet**
 
 In my example above, i assigned second interface as left interface, this means the mirrored packet will be sent to this interface. Before we continue to decode the mirrored packets, let go back and see what is the actual wireshark output from the official Analyzer VM. 
 
@@ -153,7 +153,7 @@ Now, if we open contrail-mirror-no-header.pcap, we will see the original mirrore
 
 
 
-#### Conclusion
+#### **Conclusion**
 
 * It is possible to mirror the VM traffic without official Analyzer VM, although it a bit tricky.
 
