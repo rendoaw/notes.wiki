@@ -1,4 +1,5 @@
-The proper way to mirror VM traffic in Contrail is by using its analyzer VM as documented in (https://www.juniper.net/documentation/en_US/contrail3.0/topics/task/configuration/configure-traffic-analyzer-vnc.html)
+The proper way to mirror VM traffic in Contrail is by using its analyzer VM as documented in 
+* (https://www.juniper.net/documentation/en_US/contrail3.0/topics/task/configuration/configure-traffic-analyzer-vnc.html)
 
 If you follow one of the procedures that documented in the link above, Analyzer VM will automatically give you a wireshark via VNC console. This is good enough for quick troubleshooting purpose, but i started to have a problem if i want to generate and download the pcap file. 
 
