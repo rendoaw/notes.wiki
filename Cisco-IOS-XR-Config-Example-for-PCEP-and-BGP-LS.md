@@ -93,7 +93,7 @@
 
 * The following LSP is delegated to PCE server. Make sure both path option and pce delegation are set properly.
 
-    ```
+```
 interface tunnel-te1
  ipv4 unnumbered Loopback0
  destination 13.0.0.4
@@ -102,11 +102,11 @@ interface tunnel-te1
  pce
   delegation
 !
-    ```
+```
 
 * The following LSP will prefer path received from external controller and if external controller is not available, it will fallback to router own calculated dynamic path 
 
-    ```
+```
 interface tunnel-te3
  ipv4 unnumbered Loopback0
  destination 13.0.0.4
@@ -117,11 +117,11 @@ interface tunnel-te3
   delegation
  !
 !
-    ```
+```
 
 * this is what looks like when external controller is available
 
-    ```
+```
     RP/0/0/CPU0:xr-13-02#show mpls traffic-eng tunnels name tunnel-te3 detail
     Sat Jul 18 01:16:56.716 UTC
 
@@ -188,11 +188,11 @@ interface tunnel-te3
     Displayed 1 up, 0 down, 0 recovering, 0 recovered heads
     RP/0/0/CPU0:xr-13-02#
 
-    ```
+```
 
 * this is what looks like if controller IS NOT available. The path will only change if the path that previously received from external controller is no longer valid.
 
-    ```
+```
     RP/0/0/CPU0:xr-13-02#show mpls traffic-eng tunnels name tunnel-te3 detail
     Sat Jul 18 01:34:49.923 UTC
 
@@ -261,7 +261,7 @@ interface tunnel-te3
     Displayed 1 (of 3) heads, 0 (of 3) midpoints, 0 (of 0) tails
     Displayed 1 up, 0 down, 0 recovering, 0 recovered heads
     RP/0/0/CPU0:xr-13-02#
-    ```
+```
 
 
 ### PCE Initiated LSP
