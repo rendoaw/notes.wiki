@@ -266,7 +266,7 @@ interface tunnel-te3
 
 ### PCE Initiated LSP
 
-* The following LSP is created from NorthStar. Notice that IOS-XR normalizes the tunnel name and keep the actual tunnel name as Signalled Name. 
+* The following LSP is created from external controller. Notice that IOS-XR normalizes the tunnel name and keep the actual tunnel name as Signalled Name. 
 
 ```
 RP/0/0/CPU0:xr-13-02#show mpls traffic-eng tunnels name tunnel-te1000 detail
