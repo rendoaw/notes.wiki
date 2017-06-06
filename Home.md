@@ -24,5 +24,10 @@
 
 ---------
 
+### Misc
+* [Git workflow illustrated](Git-workflow-illustrated)
+
+----------
+
 **Notes**
 * More "notes" are available in this repo master branch (https://github.com/rendoaw/notes)
